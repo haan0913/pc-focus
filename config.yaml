@@ -1,0 +1,175 @@
+llm_backends:
+  ollama:
+    host: http://localhost:11434
+    enabled: true
+  llama_cpp:
+    host: http://localhost:8080
+    enabled: true
+  lm_studio:
+    host: http://localhost:1234
+    enabled: true
+cpu:
+  total_cores: 32
+  background_cores_full_gpu: 4
+  background_cores_mostly_gpu: 8
+  background_cores_mixed: 16
+llm_mode:
+  kill:
+  - OneDrive.exe
+  - Dropbox.exe
+  - googledrivesync.exe
+  - steam.exe
+  - EpicGamesLauncher.exe
+  - GogGalaxy.exe
+  - spotify.exe
+  - Discord.exe
+  - Slack.exe
+  - Teams.exe
+  - MicrosoftTeams.exe
+  - SnagitEditor.exe
+  - ShareX.exe
+  suspend:
+  - chrome.exe
+  - firefox.exe
+  - msedge.exe
+  - brave.exe
+  - opera.exe
+  throttle:
+  - SearchIndexer.exe
+  - MsMpEng.exe
+  - NisSrv.exe
+  - SgrmBroker.exe
+  - DiagTrack
+  - WmiPrvSE.exe
+  - taskhostw.exe
+  - backgroundTaskHost.exe
+  - spoolsv.exe
+  - WUDFHost.exe
+  boost:
+  - ollama.exe
+  - llama-server.exe
+  - llama-cli.exe
+  - llama.exe
+  - python.exe
+focus_mode:
+  idle_timeout: 30
+  poll_interval: 2.0
+  contexts:
+    coding:
+      processes:
+      - code.exe
+      - cursor.exe
+      - pycharm64.exe
+      - idea64.exe
+      - devenv.exe
+      - vim.exe
+      - nvim.exe
+      - sublime_text.exe
+      - notepad++.exe
+      window_keywords:
+      - Visual Studio Code
+      - PyCharm
+      - IntelliJ IDEA
+      - VS Code
+      - Cursor
+      - Sublime Text
+      - Notepad++
+      keep:
+      - code.exe
+      - cursor.exe
+      - pycharm64.exe
+      - idea64.exe
+      - devenv.exe
+      - python.exe
+      - node.exe
+      - git.exe
+      - cmd.exe
+      - powershell.exe
+      - WindowsTerminal.exe
+      - wt.exe
+      throttle:
+      - chrome.exe
+      - firefox.exe
+      - msedge.exe
+      - brave.exe
+      - Slack.exe
+      - Discord.exe
+      - spotify.exe
+      - steam.exe
+      suspend:
+      - OneDrive.exe
+      - Dropbox.exe
+      - EpicGamesLauncher.exe
+    browsing:
+      processes:
+      - chrome.exe
+      - firefox.exe
+      - msedge.exe
+      - brave.exe
+      - opera.exe
+      window_keywords: []
+      keep:
+      - chrome.exe
+      - firefox.exe
+      - msedge.exe
+      - brave.exe
+      - opera.exe
+      throttle:
+      - code.exe
+      - cursor.exe
+      - steam.exe
+      - spotify.exe
+      suspend:
+      - SearchIndexer.exe
+      - OneDrive.exe
+    media:
+      processes:
+      - vlc.exe
+      - mpv.exe
+      - mpc-hc64.exe
+      - potplayer64.exe
+      - mpc-be64.exe
+      window_keywords:
+      - VLC
+      - mpv
+      - MPC-HC
+      - PotPlayer
+      - Netflix
+      - YouTube
+      - Prime Video
+      keep:
+      - vlc.exe
+      - mpv.exe
+      - mpc-hc64.exe
+      - potplayer64.exe
+      - mpc-be64.exe
+      - audiodg.exe
+      throttle:
+      - code.exe
+      - cursor.exe
+      - SearchIndexer.exe
+      - MsMpEng.exe
+      suspend:
+      - steam.exe
+      - EpicGamesLauncher.exe
+      - OneDrive.exe
+    gaming:
+      processes:
+      - steam.exe
+      window_keywords: []
+      keep:
+      - steam.exe
+      - GameOverlayUI.exe
+      throttle:
+      - SearchIndexer.exe
+      - MsMpEng.exe
+      - OneDrive.exe
+      - Dropbox.exe
+      suspend:
+      - code.exe
+      - cursor.exe
+      - Slack.exe
+      - Teams.exe
+user_pinned:
+- MsMpEng.exe
+- backgroundTaskHost.exe

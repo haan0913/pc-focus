@@ -1,0 +1,1 @@
+OK: NVIDIA GeForce RTX 3080 Ti power: 85743 util: 27
